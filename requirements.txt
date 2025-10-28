@@ -1,0 +1,8 @@
+Flask==2.2.5
+Flask-Cors==3.0.10
+PyMySQL==1.0.3
+python-dotenv==1.0.0
+
+# Optional / recommended for production
+# gunicorn==20.1.0
+# waitress==2.1.2
